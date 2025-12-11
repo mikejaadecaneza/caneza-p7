@@ -1,0 +1,1 @@
+export const API_BASE = 'https://caneza-p5-1.onrender.com/auth' 
